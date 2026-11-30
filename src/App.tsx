@@ -1,3 +1,5 @@
+import { whatsappLink } from "./lib/whatsapp";
+
 function App() {
   return (
     <main className="min-h-screen p-8">
@@ -11,11 +13,16 @@ function App() {
         Sabor rústico, carne nobre grelhada no calor da brasa.
       </p>
       <p className="font-label text-cream font-semibold mt-4">R$ 42,90</p>
-      <button className="mt-6 rounded-2xl bg-primary px-6 py-3 font-semibold text-on-primary hover:bg-primary-hover">
+      <a
+        href={whatsappLink()}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-6 inline-block rounded-2xl bg-primary px-6 py-3 font-semibold text-on-primary hover:bg-primary-hover"
+      >
         Pedir no WhatsApp
-      </button>
+      </a>
     </main>
-  )
+  );
 }
 
-export default App
+export default App;
