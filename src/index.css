@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@fontsource-variable/epilogue";
+@import "@fontsource-variable/manrope";
+@import "@fontsource-variable/space-grotesk";
+
+@theme {
+    /* Fundos grafite (do print do Stitch) */
+    --color-background: #11131a;
+    --color-surface: #1d1f27;
+    --color-surface-alt: #282a31;
+    --color-border: #33343c;
+
+    /* Textos */
+    --color-heading: #f3f4f6;
+    --color-text: #e2e2ec;
+    --color-text-secondary: #d1d5db;
+    --color-text-tertiary: #9ca3af;
+
+    /* Laranja queimado como cor de ação */
+    --color-primary: #ff7700;
+    --color-primary-hover: #e56717;
+    --color-on-primary: #0b0c10;
+
+    /* Âmbar para etiquetas e creme para preços */
+    --color-accent: #f59e0b;
+    --color-cream: #fed7aa;
+
+    --font-display: 'Epilogue Variable', sans-serif;
+    --font-body: 'Manrope Variable', sans-serif;
+    --font-label: 'Space Grotesk Variable', sans-serif;
+}
+
+:root {
+    color-scheme: dark;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+}
