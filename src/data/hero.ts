@@ -9,6 +9,6 @@ export const heroChips = [
 
 export const heroStats = [
   { valor: "18:30", rotulo: "Abertura", destaque: false },
-  { valor: "35-45min", rotulo: "Média de entrega", destaque: true },
-  { valor: "Ter-Dom", rotulo: "Dias de abertura", destaque: false },
+  { valor: "35-45min", rotulo: "Entrega", destaque: true },
+  { valor: "Ter-Dom", rotulo: "Aberto", destaque: false },
 ];
