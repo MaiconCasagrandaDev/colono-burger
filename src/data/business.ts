@@ -1,10 +1,10 @@
-const enderecoBusca = "Centro, Bento Gonçalves - RS";
+const enderecoBusca = "Bairro Planalto, Bento Gonçalves - RS";
 
 export const business = {
   nome: "Colono Burger",
   slogan: "Sabor rústico da Serra Gaúcha",
   cidade: "Bento Gonçalves - RS",
-  endereco: "Centro, Bento Gonçalves - RS",
+  endereco: "Bairro Planalto, Bento Gonçalves - RS",
   enderecoAviso: "Endereço fictício",
   whatsapp: "5554996229897",
   horarios: [

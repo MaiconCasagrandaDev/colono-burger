@@ -1,6 +1,7 @@
-import { Clock, MapPin, Navigation, type LucideIcon } from "lucide-react";
+import { ArrowRight, Clock, Flame, MapPin, Navigation, type LucideIcon } from "lucide-react";
 import type { ReactNode } from "react";
 import { business } from "../data/business";
+import mapa from "../assets/mapa.webp";
 import { SectionHeading } from "./SectionHeading";
 
 type InfoCardProps = {
@@ -73,7 +74,53 @@ export function Location() {
           </InfoCard>
         </div>
 
-        {/* O mapa entra no próximo passo (lg:col-span-3) */}
+        <div className="group relative min-h-80 overflow-hidden rounded-3xl shadow-[0_20px_40px_-15px_rgba(0,0,0,0.8)] ring-1 ring-primary/10 lg:col-span-3">
+          <img
+            src={mapa}
+            alt=""
+            width={1310}
+            height={819}
+            loading="lazy"
+            decoding="async"
+            className="absolute inset-0 size-full object-cover transition-transform duration-500 [filter:invert(1)_hue-rotate(180deg)_brightness(0.85)_contrast(0.9)] group-hover:scale-105"
+          />
+
+          <span className="absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-full flex-col items-center">
+            <span className="flex items-center gap-1.5 rounded-full bg-surface px-3 py-1.5 font-label text-xs font-semibold text-heading shadow-lg ring-1 ring-primary/30">
+              <Flame className="size-3.5 text-primary" aria-hidden="true" />
+              Colono Burger
+            </span>
+            <span className="mt-1 size-4 rounded-full border-4 border-primary bg-background shadow-[0_0_20px_rgba(255,119,0,0.6)]" />
+          </span>
+
+          <span className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-4 rounded-2xl bg-background/85 px-4 py-3 backdrop-blur">
+            <span className="flex items-center gap-2 font-label text-xs text-text-secondary">
+              <MapPin className="size-4 shrink-0 text-primary" aria-hidden="true" />
+              Bento Gonçalves - Serra Gaúcha
+            </span>
+            <span className="flex shrink-0 items-center gap-1 font-label text-xs font-semibold text-primary">
+              Abrir no mapa
+              <ArrowRight className="size-3.5" aria-hidden="true" />
+            </span>
+          </span>
+
+          <a
+            href={business.mapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Abrir a localização no Google Maps"
+            className="absolute inset-0"
+          />
+
+          <a
+            href="https://www.openstreetmap.org/copyright"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="absolute top-3 right-3 rounded bg-background/70 px-2 py-0.5 text-[10px] text-text-tertiary hover:text-heading"
+          >
+            © OpenStreetMap contributors
+          </a>
+        </div>
       </div>
     </section>
   );
