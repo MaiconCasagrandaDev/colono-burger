@@ -96,7 +96,7 @@ export function Location() {
           <span className="absolute inset-x-4 bottom-4 flex items-center justify-between gap-4 rounded-2xl bg-background/85 px-4 py-3 backdrop-blur">
             <span className="flex items-center gap-2 font-label text-xs text-text-secondary">
               <MapPin className="size-4 shrink-0 text-primary" aria-hidden="true" />
-              Bento Gonçalves - Serra Gaúcha
+              Bento Gonçalves<span className="hidden sm:inline"> - Serra Gaúcha</span>
             </span>
             <span className="flex shrink-0 items-center gap-1 font-label text-xs font-semibold text-primary">
               Abrir no mapa
