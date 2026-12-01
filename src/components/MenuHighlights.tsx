@@ -1,4 +1,6 @@
 import { Bike } from "lucide-react";
+import { menu } from "../data/menu";
+import { MenuCard } from "./MenuCard";
 import { SectionHeading } from "./SectionHeading";
 
 export function MenuHighlights() {
@@ -17,7 +19,11 @@ export function MenuHighlights() {
         </span>
       </div>
 
-      {/* Os cards entram no próximo passo */}
+      <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        {menu.map((item) => (
+          <MenuCard key={item.nome} {...item} />
+        ))}
+      </div>
     </section>
   );
 }
