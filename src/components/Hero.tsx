@@ -9,7 +9,7 @@ export function Hero() {
     <section id="inicio" className="mx-auto max-w-6xl overflow-hidden px-5 pt-10 pb-16 text-center sm:pt-16">
       <span className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-1.5 font-label text-[10px] font-medium uppercase tracking-widest text-accent sm:text-xs">
         <Flame className="size-3.5 text-primary" aria-hidden="true" />
-        Autêntico da Serra Gaúcha • Bento Gonçalves
+        Autêntico da Serra Gaúcha<span className="hidden sm:inline"> • Bento Gonçalves</span>
       </span>
 
       <h1 className="mx-auto mt-6 max-w-3xl font-display text-4xl leading-tight font-extrabold tracking-tight text-heading sm:text-5xl lg:text-[3.5rem]">
@@ -22,11 +22,11 @@ export function Hero() {
         serrano derretido com perfeição artesanal.
       </p>
 
-      <div className="mt-12">
+      <div className="mt-8 sm:mt-12">
         <FloatingBurger />
       </div>
 
-      <div className="mt-12 flex flex-col gap-3 sm:flex-row sm:justify-center">
+      <div className="mt-8 flex flex-col gap-3 sm:mt-12 sm:flex-row sm:justify-center">
         <a
           href={whatsappLink()}
           target="_blank"
