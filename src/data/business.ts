@@ -8,8 +8,8 @@ export const business = {
   enderecoAviso: "Endereço fictício",
   whatsapp: "5554996229897",
   horarios: [
-    { dias: "Terça a domingo", horas: "18:30 às 23:30" },
-    { dias: "Segunda-feira", horas: "Fechado" },
+    { dias: "Terça a domingo", horas: "18:30 às 23:30", aberto: true },
+    { dias: "Segunda-feira", horas: "Fechado", aberto: false },
   ],
   mapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(enderecoBusca)}`,
   wazeUrl: `https://waze.com/ul?q=${encodeURIComponent(enderecoBusca)}`,
