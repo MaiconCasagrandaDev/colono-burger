@@ -27,8 +27,8 @@ export function MenuCard({ nome, preco, descricao, etiqueta, destaque, info, Ico
       </div>
 
       <div className="mt-5 flex items-start justify-between gap-4">
-        <h3 className="font-display text-xl font-semibold text-heading">{nome}</h3>
-        <p className="shrink-0 font-label text-xl font-bold text-accent">{preco}</p>
+        <h3 className="font-display text-lg font-semibold text-heading">{nome}</h3>
+        <p className="shrink-0 font-label text-lg font-bold text-accent">{preco}</p>
       </div>
 
       <p className="mt-3 text-sm leading-relaxed text-text-secondary">{descricao}</p>
