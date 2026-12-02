@@ -8,7 +8,6 @@ import smash from "../assets/menu/smash-duplo-bacon.webp";
 
 export type ItemCardapio = {
   nome: string;
-  preco: string;
   descricao: string;
   etiqueta: string;
   destaque: boolean;
@@ -20,7 +19,6 @@ export type ItemCardapio = {
 export const menu: ItemCardapio[] = [
   {
     nome: "Colono Prime Burger",
-    preco: "R$ 42,90",
     descricao:
       "Double smashed Angus 180g, queijo colonial tostado, bacon artesanal da serra, cebola caramelizada no vinho tinto e maionese defumada no pão brioche.",
     etiqueta: "Carro-chefe",
@@ -31,7 +29,6 @@ export const menu: ItemCardapio[] = [
   },
   {
     nome: "Costela & Chimichurri",
-    preco: "R$ 44,90",
     descricao:
       "Hambúrguer de costela bovina 200g, queijo provolone derretido, chimichurri fresco da casa e rúcula silvestre no pão rústico.",
     etiqueta: "Na brasa",
@@ -42,7 +39,6 @@ export const menu: ItemCardapio[] = [
   },
   {
     nome: "Smash Duplo Bacon",
-    preco: "R$ 38,90",
     descricao:
       "Dois ultra smashes crocantes de 90g, cheddar inglês cremoso, fatias crocantes de bacon colonial e molho secreto Colono.",
     etiqueta: "Mais vendido",
@@ -53,7 +49,6 @@ export const menu: ItemCardapio[] = [
   },
   {
     nome: "Bella Serra Veggie",
-    preco: "R$ 39,90",
     descricao:
       "Burger de grão-de-bico com cogumelos salteados, queijo provolone empanado, tomate grelhado e pesto artesanal de manjericão.",
     etiqueta: "Vegetariano",
@@ -64,7 +59,6 @@ export const menu: ItemCardapio[] = [
   },
   {
     nome: "Batatas Rústicas & Alecrim",
-    preco: "R$ 24,90",
     descricao:
       "Batatas rústicas cortadas à mão com casca, aromatizadas com alecrim fresco da serra gaúcha, sal grosso e aioli de alho assado.",
     etiqueta: "Para compartilhar",
@@ -75,7 +69,6 @@ export const menu: ItemCardapio[] = [
   },
   {
     nome: "Milk-shake Doce de Leite & Vinho",
-    preco: "R$ 26,90",
     descricao:
       "Sorvete artesanal de baunilha batido com doce de leite caseiro cremoso e redução aveludada de vinho colonial gaúcho.",
     etiqueta: "Sobremesa especial",

@@ -2,7 +2,7 @@ import { ShoppingCart } from "lucide-react";
 import type { ItemCardapio } from "../data/menu";
 import { whatsappLink } from "../lib/whatsapp";
 
-export function MenuCard({ nome, preco, descricao, etiqueta, destaque, info, Icone, imagem }: ItemCardapio) {
+export function MenuCard({ nome, descricao, etiqueta, destaque, info, Icone, imagem }: ItemCardapio) {
   const mensagem = `Olá, Maicon! Vi a demo do Colono Burger e cliquei em pedir o ${nome}. Quero um site assim para o meu negócio.`;
 
   return (
@@ -26,10 +26,7 @@ export function MenuCard({ nome, preco, descricao, etiqueta, destaque, info, Ico
         </span>
       </div>
 
-      <div className="mt-5 flex items-start justify-between gap-4">
-        <h3 className="font-display text-lg font-semibold text-heading">{nome}</h3>
-        <p className="shrink-0 font-label text-lg font-bold text-accent">{preco}</p>
-      </div>
+      <h3 className="mt-5 font-display text-lg font-semibold text-heading">{nome}</h3>
 
       <p className="mt-3 text-sm leading-relaxed text-text-secondary">{descricao}</p>
 
